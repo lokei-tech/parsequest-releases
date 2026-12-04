@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-04T06:28:33Z",
+  "pub_date": "2026-12-04T15:15:45Z",
+  "notes": "ParseQuest Desktop v0.1.19 release",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRkV3OFJOVkFIMUFlUE9yRVNnRncxQ09lczNmUGVLc0k1a0IwZ3pGV0p4YlNuMUE0SXY4anllYlY5RGRxeUV0d2hmMTdheXB6RGdiQzhJbFlpNkdrdlN5ZUswZFA3SFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY1NzExCWZpbGU6UGFyc2VRdWVzdCBEZXNrdG9wXzAuMS4xOF94NjQtc2V0dXAuZXhlCkNlWVg0cFdxeFNaMVFCS1FhblVoRXF6STYrakZJME83bGhqZnk5MlpYYVlyZmRSV1UzRzF2WkxJVXBRMEJUZUNrdlpZL2lhZmlCMlBjM0s3NnVFUEJBPT0K",
-      "url": "https://github.com/lokei-tech/parsequest-releases/releases/download/v0.1.18/ParseQuest.Desktop_0.1.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRkV3OFJOVkFIMU5KQTF0Q2VObGxUcnVPOGxubFFzMmVNbEF2eTF6OHF2ZzVFT3FHRHdXb2dDdllncGkxME0xcllOYnpOU2FvWDlEczZxZnNVcjl6aGl2TjBRSHNXU2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3MzQyCWZpbGU6UGFyc2VRdWVzdCBEZXNrdG9wXzAuMS4xOV94NjQtc2V0dXAuZXhlCjNsN2lYQVlYQzZOcXRESVRUR1JWemt5YlJxZThXQmxmRjY5dVRvWUNHU0tVY1VXOVBjRHlmSlcxc0RuNVJKTTZSTVBxaXh1US9TdjQxQXZ4YmFYcUNRPT0K",
+      "url": "https://github.com/lokei-tech/parsequest-releases/releases/download/v0.1.19/ParseQuest.Desktop_0.1.19_x64-setup.exe"
     }
   },
-  "notes": "ParseQuest Desktop v0.1.18 release",
-  "version": "0.1.18"
+  "version": "0.1.19"
 }
